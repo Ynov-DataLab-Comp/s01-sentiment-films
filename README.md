@@ -23,6 +23,18 @@ Prédire si un avis est positif ou négatif. Le projet idéal pour démarrer et 
 4. Lancer les scripts depuis VS Code : `Ctrl+Shift+P` > **Tasks: Run Task** > tâche `HF Job` (GPU Hugging Face) ou `Local`
 5. Dupliquer le "Modèle de projet" dans Notion et y coller le lien de ce repo
 
+## Mode exercice (niveau d'aide : maximum)
+Les scripts sont **à compléter** : ils sont découpés en BLOCS numérotés, avec des `# TODO` à remplacer et,
+à la fin de chaque bloc, une vérification qui dit si le bloc est bon. Le script s'arrête au premier bloc pas fini,
+avec un message qui explique quoi faire : on avance bloc par bloc en relançant le script.
+
+- S01 : aide maximum (explications + indice de code pour chaque bloc)
+- S02 : aide moyenne (explications + fonctions à utiliser)
+- S03 : aide légère (objectifs + pistes)
+
+Pour un script d'entraînement, toujours tester d'abord en local, gratuit et rapide :
+`.\local.ps1 -Script scripts\02_training.py -Rapide` (tâche VS Code "Local : test rapide"), puis `git push` et `.\job.ps1`.
+
 ## Scripts
 Les calculs lourds tournent sur les GPU Hugging Face (**Jobs**, facturés à la seconde sur les crédits). Rien à installer pour le GPU.
 

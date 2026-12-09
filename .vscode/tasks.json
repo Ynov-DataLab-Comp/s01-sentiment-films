@@ -8,6 +8,12 @@
       "problemMatcher": []
     },
     {
+      "label": "Local : test rapide (CPU, petit échantillon, rien n'est publié)",
+      "type": "shell",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File ${workspaceFolder}/local.ps1 -Script ${input:scriptRapide} -Rapide",
+      "problemMatcher": []
+    },
+    {
       "label": "Local : lancer un script",
       "type": "shell",
       "command": "powershell -NoProfile -ExecutionPolicy Bypass -File ${workspaceFolder}/local.ps1 -Script ${input:scriptLocal}",
@@ -73,6 +79,14 @@
       "id": "jobId",
       "type": "promptString",
       "description": "ID du job (voir 'HF Job : lister mes jobs')"
+    },
+    {
+      "id": "scriptRapide",
+      "type": "pickString",
+      "description": "Script à tester en local",
+      "options": [
+        "scripts/02_training.py"
+      ]
     }
   ]
 }
